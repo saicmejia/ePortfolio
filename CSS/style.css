@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+body {
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.bio-image {
+    width: 200px;
+    margin: 0 0 15px 15px;
+}
+.index-image {
+  width: 500px;
+  margin: 0 0 15px 15px;
+}
+#background {
+  color: #334f36;
+}
+#education {
+  color: #571d1d;
+}
+#goals {
+  color: #043263;
+}
+li {
+  text-align: left;
+  text-indent: 2em;
+  max-width: 60ch;
+  margin: 0 auto;
+}
+p {
+  text-align: left;
+  text-indent: 2em;
+  max-width: 60ch;
+  margin: 0 auto;
+    font-family: "Times New Roman", Times, serif;
+}
+body {
+  padding-bottom: 24px;
+}
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: #bfe3ff;
+    color: black;
+    text-align: center;
+  }
+
+  <!-- Used ChatGPT to understand how the CSS font-family property works. Final code and design are my own. -->
